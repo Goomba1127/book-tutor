@@ -1,0 +1,12 @@
+{
+  "english": {
+    "support_level": "B",
+    "self_reported": "Not specified",
+    "notes": ["Do not infer mathematics/programming ability from English level."],
+    "observations": []
+  },
+  "learning": {
+    "background": {"mathematics": "unknown", "programming": "unknown"},
+    "preferences": ["No quotas, streaks, forced review or reminders."]
+  }
+}
